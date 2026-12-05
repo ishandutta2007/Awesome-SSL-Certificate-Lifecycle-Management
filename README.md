@@ -103,6 +103,9 @@ Curated list of leading open-source repositories for automated issuance, private
 - **[trustsweep](https://github.com/hamarshehmhmd/trustsweep)** [![GitHub_Stars](https://img.shields.io/github/stars/hamarshehmhmd/trustsweep?style=social&color=white)](https://github.com/hamarshehmhmd/trustsweep/stargazers)  
   CLI that finds every CA trust store on a machine or unpacked container image (OS bundle, Python certifi and pip copies, Java cacerts, Node built-ins) and checks that a root CA is present, absent or not expired in all of them.
 
+- **[SiteWatcher](https://github.com/NikKurkov/sitewatcher)**  
+  Self-hosted website monitor that checks the served TLS certificate and alerts before expiry, alongside uptime and domain registration checks. It monitors certificates; it does not issue or renew them.
+
 ---
 
 ## 🏗️ Reference Architecture & Frameworks
