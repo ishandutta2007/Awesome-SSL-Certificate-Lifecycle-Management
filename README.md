@@ -27,6 +27,7 @@ As certificate lifetimes shrink (toward 45-day validity windows) and zero-trust 
 ## 📌 Table of Contents
 
 - [☁️ SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [Self-hosted commercial platforms](#self-hosted-commercial-platforms)
 - [💻 Open-Source GitHub Projects](#-open-source-github-projects)
 - [🏗️ Reference Architecture & Frameworks](#️-reference-architecture--frameworks)
 - [📈 Star History](#-star-history)
@@ -51,6 +52,12 @@ As certificate lifetimes shrink (toward 45-day validity windows) and zero-trust 
 | **[ZeroSSL](https://zerossl.com/)** | **~$5M - $10M ARR**<br>*(Part of apilayer / Idera, Inc. portfolio)* | Certificate authority and management tools with ACME support and free/paid certificate options. | Basic plan starts at $9.99/month ($119.88/year); Premium at $52.99/month | Free forever plan (3 90-day certificates via UI; unlimited 90-day certificates via ACME API) |
 | **[KeyTalk](https://www.keytalk.com/)** | **~$3M - $5M ARR**<br>*(Privately held Dutch enterprise PKI & CKMS provider)* | Certificate and key management solutions focused on automated delivery and lifecycle. | CKMS platform licenses start at ~€2,500/year (~$2,700/year) based on managed seats/endpoints | 30-day Proof of Concept (PoC) / evaluation trial license with full technical consultation |
 | **[Certify The Web](https://certifytheweb.com/)** | **~$1M - $2M ARR**<br>*(Bootstrapped profitable micro-SaaS)* | Windows-oriented certificate management and ACME automation for IIS and related workloads. | $59.00/year per server license (or $4.99/server/month on Microsoft Azure Marketplace) | Free forever Community Edition (manages up to 5 certificates per server install; community support) |
+
+---
+
+## Self-hosted commercial platforms
+
+- **[sslbrain](https://sslbrain.com/en/)** (FairSSL A/S, Denmark): On-premise software that manages SSL/TLS certificates from any ACME CA or Windows CA and installs them through built-in agents for 100+ server and appliance products. Keys and credentials stay local. EU-owned with EU-hosted cloud services. [Inspectable source code](https://sslbrain.com/en/docs/security/#source) under a proprietary licence. [Free and paid plans](https://sslbrain.com/en/pricing/).
 
 ---
 
